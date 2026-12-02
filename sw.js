@@ -1,7 +1,7 @@
 // Xarajatlar hisobi — offline ishlash uchun service worker
-const CACHE = "xh-v2";
+const CACHE = "xh-v4";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./privacy.html",
-  "./icons/icon-192.png", "./icons/icon-512.png", "./icons/maskable-512.png"];
+  "./icon-192.png", "./icon-512.png", "./maskable-512.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
